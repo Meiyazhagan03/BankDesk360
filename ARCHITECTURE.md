@@ -167,12 +167,10 @@ Onboarding and Risk, Service and SLA, Customers and Channels, and Integration He
 
 ## Screenshots
 
-Images are stored in [`screenshots/`](screenshots/). All data shown is synthetic.
+Public pages of the Nexora Bank site. All data is synthetic.
 
 | | |
 |---|---|
-| **Public home page**<br/>![Home page](screenshots/01-home.png) | **Open an Account form**<br/>![Open an Account](screenshots/02-open-account.png) |
-| **Net Banking login**<br/>![Login](screenshots/03-login.png) | **Customer dashboard**<br/>![Dashboard](screenshots/04-dashboard.png) |
-| **Service request with OTP**<br/>![Service request](screenshots/05-service-request.png) | **Agentforce chat**<br/>![Chat](screenshots/06-chat.png) |
-| **Application record with KYC panel**<br/>![Application](screenshots/07-application-kyc.png) | **Case with SLA milestones**<br/>![Case](screenshots/08-case-sla.png) |
-| **Lifecycle dashboard**<br/>![Dashboard](screenshots/09-lifecycle-dashboard.png) | **Nexora Pay app**<br/>![Nexora Pay](screenshots/10-nexora-pay.png) |
+| **Home page**<br/>![Home page](screenshots/01-home.png) | **Open an Account form**<br/>![Open an Account](screenshots/02-open-account.png) |
+| **Net Banking login**<br/>![Login](screenshots/03-login.png) | **Track an application**<br/>![Track application](screenshots/04-track-application.png) |
+| **Help & Support**<br/>![Help](screenshots/05-help.png) | |
