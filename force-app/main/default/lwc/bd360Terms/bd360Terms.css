@@ -1,0 +1,8 @@
+.terms-text {
+    white-space: pre-line;
+    line-height: 1.5;
+}
+.terms-scroll {
+    max-height: 18rem;
+    overflow-y: auto;
+}
