@@ -67,6 +67,7 @@ Before the first deploy, replace these placeholders with usernames and addresses
 | `networks/Nexora Bank.network-meta.xml` | `noreply@nexorabank.example` (site email sender) |
 | `queues/BD360_Chat_Support.queue-meta.xml` | `admin@nexorabank.example.bd360` (queue member) |
 | `platformEventSubscriberConfigs/BD360_Portal_Submission_Config...xml` | `admin@nexorabank.example.bd360` (run-as user) |
+| Email templates, agent, site, CORS/CSP, branding sets, mobile app | `your-site.my.site.com`, `your-site.my.salesforce-sites.com`, `your-org.lightning.force.com` (your org's domains) |
 
 Then publish the agent and the site:
 
