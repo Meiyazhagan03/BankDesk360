@@ -83,6 +83,17 @@ npm run test:unit
 sf apex run test --target-org bd360 --code-coverage --result-format human --wait 20
 ```
 
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Meiyazhagan.
+
+Third-party files keep their own licenses:
+
+| File | License |
+|---|---|
+| `staticresources/NexoraJsPdf` (jsPDF) | MIT |
+| `staticresources/NexoraSiteAssets/fonts` (Inter, Plus Jakarta Sans) | SIL Open Font License 1.1 (license files included) |
+
 ## Disclaimer
 
 Nexora Bank is fictional. This project is a demo with synthetic data. It is not a real banking service
