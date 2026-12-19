@@ -29,6 +29,11 @@ export default class Bd360Terms extends LightningElement {
         return this.scrollable ? 'terms-text terms-scroll slds-box slds-theme_default' : 'terms-text';
     }
 
+    // Full page = site width and margins (nx-wrap); flow screen = no extra wrapper styling
+    get wrapClass() {
+        return this.scrollable ? '' : 'nx-wrap terms-page';
+    }
+
     get versionLine() {
         if (!this.terms) {
             return '';

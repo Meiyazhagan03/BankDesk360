@@ -45,6 +45,14 @@ describe('c-bd360-terms', () => {
         getCurrentTerms.emit(SAMPLE);
         await Promise.resolve();
         expect(one(element, 'text').className).toBe('terms-text');
+        expect(one(element, 'wrap').className).toBe('nx-wrap terms-page');
+    });
+
+    it('adds no page margins inside a flow scroll box', async () => {
+        const element = render({ scrollable: true });
+        getCurrentTerms.emit(SAMPLE);
+        await Promise.resolve();
+        expect(one(element, 'wrap').className).toBe('');
     });
 
     it('shows an error when the terms cannot be loaded', async () => {
