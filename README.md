@@ -85,7 +85,7 @@ sf apex run test --target-org bd360 --code-coverage --result-format human --wait
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright (c) 2026 Meiyazhagan.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Meiyazhagan B.
 
 Third-party files keep their own licenses:
 
