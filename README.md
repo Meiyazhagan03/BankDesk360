@@ -84,13 +84,9 @@ npm run test:unit
 sf apex run test --target-org bd360 --code-coverage --result-format human --wait 20
 ```
 
-Co-authored-by: user1 <sudharshini1014@gmail.com>
-Co-authored-by: user2 <vkumaraswamy540@gmail.com>
-Co-authored-by: user3 <kumararish307@gmail.com>
-Co-authored-by: user4 <kotinagamanoharg@gmail.com>
-Co-authored-by: user5 <keerthanaananthu.0996@gmail.com>
-Co-authored-by: user6 <sababathy60@gmail.com>
-Co-authored-by: user7 <beautyqueensri00@gmail.com>
+## Contributors
+
+See the [project contributors](https://github.com/Meiyazhagan03/BankDesk360/graphs/contributors) on GitHub.
 
 
 ## License
